@@ -1,0 +1,1 @@
+kalk.exe formira mapirani fajl u memoriji pod imenom 'ksbridge'
