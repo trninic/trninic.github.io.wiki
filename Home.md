@@ -1,3 +1,10 @@
 Welcome to the trninic.github.io wiki!
 
-Yeah!
+## Yeah! ##
+
+* Naslov 1 *
+
+- stavka 1
+- stavka 2
+- stavka 3
+
