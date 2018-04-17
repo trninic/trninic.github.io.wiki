@@ -1,4 +1,4 @@
-Welcome to the trninic.github.io wiki!
+# Welcome to the trninic.github.io wiki! #
 
 ## Yeah! ##
 
