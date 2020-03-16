@@ -1,0 +1,6 @@
+- Obrisati kolone redom: I, G, F, E, D
+- Izabrati kolone od A do H
+- Kopirati
+- Nalijepiti u KIF > Import
+- Kontrola
+- Import
